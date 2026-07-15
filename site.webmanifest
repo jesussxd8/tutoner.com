@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "TuToner.com",
+  "short_name": "TuToner",
+  "description": "Tinta, tóner, impresoras, recargas y accesorios en Las Palmas de Gran Canaria.",
+  "lang": "es-ES",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f4eb",
+  "theme_color": "#111116",
+  "icons": [
+    {"src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
